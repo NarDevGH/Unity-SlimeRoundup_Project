@@ -5,6 +5,42 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 4
   m_ConfigSettings:
+    QuickInstaller_com.unity.purchasing_installRecorded:
+      value: 2550581500
+      flags: 0
+    QuickInstaller_com.unity.services.levelplay_installRecorded:
+      value: 2550581500
+      flags: 0
+    RecentlyUsedSceneGuid-0:
+      value: 070400025456505e54595c2446755944144e4f2e7e7c75677b781e65e1b7656c
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 0752565107075c0a54085c2616260f44174f4d792a782465787a4466b4e5363e
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5401015f53030a035f0b592314750a444516192f7b2973627e2a1e60e1b0306a
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 0208515207540d0b5a585d7242765d44434f1c2b7f2c776429281e36b7b0616d
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5a05560252505b0f540f582646725d4447161c737b2e23327a7c1b6ae0e3656f
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 550756535c055a030f0c5e7012725b44404f4d782f7177322e794965b4e1653e
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5157575e53035a08085d5a2448270644404f1c7d2a2a2462792c4f37bab63261
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 565455540053080d090a55724020084412164a79282b2562282d1c67e7b26339
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 5a0656070703085d5c080a2315275b44174f4c787d7c76687b2c4962b1b7376e
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 5504070704505e095b560a2644770a4414164c797d7c7360292f1e6ae1b6656a
+      flags: 0
     RecentlyUsedScenePath-0:
       value: 22424703114646680e0b0227036c791f04120b3e630e2922283a090ccef63876c1e838eae22a2b036b4cfa320d2a18
       flags: 0
@@ -43,9 +79,15 @@ EditorUserSettings:
   m_VCDebugCmd: 0
   m_VCDebugOut: 0
   m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 5
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
   m_VCShowFailedCheckout: 1
   m_VCOverwriteFailedCheckoutAssets: 1
   m_VCProjectOverlayIcons: 1
   m_VCHierarchyOverlayIcons: 1
   m_VCOtherOverlayIcons: 1
   m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
+  m_CompressAssetsOnImport: 1

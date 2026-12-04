@@ -94,12 +94,12 @@ public class Slime_PhysicsBasedMovement : MonoBehaviour,ISlimeMovement
         yield return null;
 
         //wait until it start falling
-        yield return new WaitUntil(() => SlimeRigidbody.velocity.y <= 0);
+        yield return new WaitUntil(() => SlimeRigidbody.linearVelocity.y <= 0);
 
         //wait until it hits the ground again
         yield return new WaitUntil(() => IsGrounded);
 
-        SlimeRigidbody.velocity = Vector3.zero;
+        SlimeRigidbody.linearVelocity = Vector3.zero;
     }
 
     public IEnumerator JumpTowards(Vector3 direction, float speed, float jumpForce)
@@ -121,12 +121,12 @@ public class Slime_PhysicsBasedMovement : MonoBehaviour,ISlimeMovement
         yield return null;
 
         //wait until it start falling
-        yield return new WaitUntil(() => SlimeRigidbody.velocity.y <= 0);
+        yield return new WaitUntil(() => SlimeRigidbody.linearVelocity.y <= 0);
 
         //wait until it hits the ground again
         yield return new WaitUntil(() => IsGrounded);
 
-        SlimeRigidbody.velocity = Vector3.zero;
+        SlimeRigidbody.linearVelocity = Vector3.zero;
     }
 
 
